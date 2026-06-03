@@ -421,6 +421,7 @@ i.fa-arrow-right {
     font-weight: 500;
     font-size: 0.95rem;
     color: var(--text-secondary);
+    white-space: nowrap;
 }
 
 .nav-item:hover,
@@ -465,6 +466,7 @@ i.fa-arrow-right {
     display: block;
     padding: 0.5rem 1rem;
     border-radius: 4px;
+    white-space: nowrap;
 }
 
 .dropdown-item:hover,
@@ -1863,5 +1865,32 @@ footer {
     /* Blog & Detail Image Containment */
     [style*="padding-top: 160px"] {
         padding-top: 80px !important;
+    }
+}
+
+/* Auth Pages Styles */
+.auth-card {
+    padding: 3rem;
+}
+
+.auth-logo {
+    font-size: 2.25rem;
+}
+
+@media (max-width: 768px) {
+    .auth-card {
+        padding: 2rem !important;
+    }
+    .auth-logo {
+        font-size: 1.75rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth-card {
+        padding: 1.5rem !important;
+    }
+    .auth-logo {
+        font-size: 1.5rem;
     }
 }
